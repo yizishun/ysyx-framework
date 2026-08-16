@@ -1,7 +1,9 @@
+
+
 # Framework Specially For YSYX Flow
 ---
 ## RTL Design
-In the path `./npc-chisel` , which is a five stage pipline RV32I processor.
+In the path `./npc-chisel` , which is a five stage pipline RV32I processor. Initialize it with `bash init.sh npc-chisel`.
 use
 ```bash
 make verilog
